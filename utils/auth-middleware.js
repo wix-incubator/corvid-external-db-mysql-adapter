@@ -1,7 +1,7 @@
 const BadRequestError = require('../model/error/bad-request')
 const UnauthorizedError = require('../model/error/unauthorized')
 
-let _configuredSecretKey = process.env.SECRET_KEY || 'wix-big-secret';
+let _configuredSecretKey = process.env.WIX_SECRET_KEY || 'wix-big-secret';
 
 const extractSecretKey = requestContext => {
   if (!requestContext) {
